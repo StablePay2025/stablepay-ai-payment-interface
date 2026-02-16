@@ -8,6 +8,7 @@ designed for autonomous AI agents operating in real-world financial environments
 This repository does not provide a production API.
 It defines the structural requirements necessary for deterministic, AI-executable payments.
 The purpose of this document is to establish a reference model for machine-driven financial execution.
+Solana-native USDC settlement models and Solana Pay–compatible execution flows are currently under evaluation as part of StablePay’s multi-chain expansion strategy.
 ________________________________________
 Problem Context
 Autonomous AI agents require payment systems that provide:
